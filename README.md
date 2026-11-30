@@ -12,7 +12,9 @@ Windows 10/11 için macOS tarzı **çentik (notch)** ve **dock** uygulaması.
 - Tam ekranda otomatik gizlenme, çoklu ekran desteği, `Ctrl+Alt+N` kısayolu
 
 ## Kurulum
-Hazır `NotchKurulum.exe` için [Releases](../../releases) sayfasına bakın.
+**[⬇️ NotchKurulum.exe indir](https://github.com/OlimperialO/centik/releases/latest)** — indirip çalıştırın, kurulum sihirbazı gerisini halleder.
+
+Demo videosu da aynı sayfada (`Centik-demo.mp4`).
 
 Kaynaktan çalıştırmak için (Python 3.10+):
 ```
