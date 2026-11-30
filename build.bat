@@ -2,7 +2,7 @@
 chcp 65001 >nul
 cd /d "%~dp0"
 echo.
-echo === Notch.exe ve NotchKurulum.exe olusturuluyor, bu birkac dakika surebilir ===
+echo === NotchWin.exe ve NotchWinKurulum.exe olusturuluyor, bu birkac dakika surebilir ===
 echo.
 
 where python >nul 2>nul
@@ -21,7 +21,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-python -m PyInstaller --noconfirm --clean --onefile --noconsole --name Notch ^
+python -m PyInstaller --noconfirm --clean --onefile --noconsole --name NotchWin ^
     --collect-all winrt ^
     --collect-all comtypes ^
     --hidden-import pycaw ^
@@ -32,9 +32,9 @@ if errorlevel 1 (
     exit /b 1
 )
 
-copy /y "dist\Notch.exe" "Notch.exe" >nul
+copy /y "dist\NotchWin.exe" "NotchWin.exe" >nul
 echo.
-echo === Notch.exe hazir. ===
+echo === NotchWin.exe hazir. ===
 echo.
 
 rem ---- Kurulum sihirbazi (Inno Setup) ----
@@ -49,7 +49,7 @@ if defined ISCC goto :build_installer
 
 echo.
 echo Inno Setup kurulamadi, bu yuzden kurulum sihirbazi olusturulmadi.
-echo Notch.exe tek basina calisir. Sihirbaz isterseniz https://jrsoftware.org/isdl.php
+echo NotchWin.exe tek basina calisir. Sihirbaz isterseniz https://jrsoftware.org/isdl.php
 echo adresinden Inno Setup 6'yi kurup bu dosyayi tekrar calistirin.
 goto :done
 
@@ -61,7 +61,7 @@ if errorlevel 1 (
     exit /b 1
 )
 echo.
-echo === NotchKurulum.exe hazir! Cift tiklayip kurabilir, baska bilgisayarlara da verebilirsiniz. ===
+echo === NotchWinKurulum.exe hazir! Cift tiklayip kurabilir, baska bilgisayarlara da verebilirsiniz. ===
 
 :done
 echo.

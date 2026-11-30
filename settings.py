@@ -94,7 +94,7 @@ class SettingsWindow(QWidget):
         super().__init__(None, Qt.WindowType.Window)
         self.menu = menu
         self.skip = set(skip)
-        self.setWindowTitle("Çentik ve Dock ayarları")
+        self.setWindowTitle("NotchWin ayarları")
         self.setObjectName("settingsRoot")
         self.resize(600, 760)
         self.setMinimumSize(480, 420)

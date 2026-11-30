@@ -820,7 +820,7 @@ def start_watchdog(settings):
     settings.sync()
     if not WIN:
         return
-    if getattr(sys, "frozen", False):  # Notch.exe
+    if getattr(sys, "frozen", False):  # NotchWin.exe
         cmd = [sys.executable, WATCHDOG_ARG, str(pid)]
     else:
         exe = sys.executable
@@ -3173,7 +3173,7 @@ class Dock:
         menu.addAction("Dock'a uygulama ekle…", self.open_picker)
         menu.addAction("Dock'a klasör ekle…", self.ask_folder)
         if self.settings_menu is not None:
-            sub = menu.addMenu("Çentik ve Dock ayarları")
+            sub = menu.addMenu("NotchWin ayarları")
             for a in self.settings_menu.actions():
                 sub.addAction(a)
         self.menu_open = True

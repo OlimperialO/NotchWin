@@ -1,5 +1,5 @@
 """
-Windows Çentik (Notch) Uygulaması
+NotchWin — Windows için çentik (notch) uygulaması
 ---------------------------------
 Ekranın üst ortasında duran, fareyle üzerine gelince açılan bir çentik.
 
@@ -3312,7 +3312,7 @@ class Notch(QWidget):
 # --------------------------------------------------------------------------- #
 def build_tray(app: QApplication, notch: Notch, hotkey_filter: HotkeyFilter, dock: Dock):
     tray = QSystemTrayIcon(make_icon(), app)
-    tray.setToolTip("Çentik")
+    tray.setToolTip("NotchWin")
     menu = QMenu()
 
     # ayarlar penceresi (menüdeki tüm ayarlar tek yerde)
@@ -3362,7 +3362,7 @@ def build_tray(app: QApplication, notch: Notch, hotkey_filter: HotkeyFilter, doc
         if enabled:
             if not register_hotkey():
                 if sys.platform == "win32":
-                    tray.showMessage("Çentik", f"{HOTKEY_TEXT} başka bir uygulama tarafından kullanılıyor.")
+                    tray.showMessage("NotchWin", f"{HOTKEY_TEXT} başka bir uygulama tarafından kullanılıyor.")
                 hotkey_action.blockSignals(True)
                 hotkey_action.setChecked(False)
                 hotkey_action.blockSignals(False)
@@ -3457,6 +3457,11 @@ def main():
         return
     if _already_running():
         return
+    if getattr(sys, "frozen", False) and autostart_enabled():
+        try:  # exe adı/yeri değiştiyse (ör. Notch.exe -> NotchWin.exe) başlangıç kaydını güncelle
+            set_autostart(True)
+        except OSError:
+            pass
     app = QApplication(sys.argv)
     app.setQuitOnLastWindowClosed(False)
     app.setApplicationName(APP_NAME)

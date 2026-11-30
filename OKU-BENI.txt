@@ -1,5 +1,5 @@
-CENTIK - Windows icin MacBook tarzi centik uygulamasi
-=====================================================
+NOTCHWIN - Windows icin MacBook tarzi centik (notch) ve dock uygulamasi
+=======================================================================
 
 KURULUM (Windows 10/11, Python 3.10 veya ustu gerekli)
 1) Bu klasorun icindekileri bir yere cikarin (zip'in icinde calistirmayin).
@@ -7,8 +7,8 @@ KURULUM (Windows 10/11, Python 3.10 veya ustu gerekli)
    Kurulumda "Add python.exe to PATH" kutusunu isaretleyin.
 3) build.bat dosyasina cift tiklayin. Birkac dakika surer.
 4) Klasorde iki dosya olusur:
-   - Notch.exe          : kurulum gerektirmez, cift tiklayinca calisir
-   - NotchKurulum.exe   : kurulum sihirbazi (baskasina da verilebilir)
+   - NotchWin.exe        : kurulum gerektirmez, cift tiklayinca calisir
+   - NotchWinKurulum.exe : kurulum sihirbazi (baskasina da verilebilir)
 
 Hizli deneme (exe yapmadan): komut satirinda
    pip install -r requirements.txt
@@ -39,7 +39,7 @@ DENENECEKLER (hepsi calisiyor mu?)
 [ ] Dock simgelerinin uzerinde gezinince buyuyorlar ve adlari ustte cikiyor
 [ ] Dock'ta tiklama: kapali program aciliyor (simge zipliyor), acik olan one
     geliyor, zaten ondeyse kuculuyor; orta tik = yeni pencere
-[ ] Dock sag tik: pencere listesi, "Dock'ta tut", kapat, "Centik ve Dock ayarlari"
+[ ] Dock sag tik: pencere listesi, "Dock'ta tut", kapat, "NotchWin ayarlari"
 [ ] Ekrani kaplayan pencere acinca dock asagi saklaniyor, fareyi en alta
     goturunce geri cikiyor
 [ ] Dosyayi Geri Donusum Kutusu simgesine birakinca cope gidiyor
@@ -66,7 +66,7 @@ DENENECEKLER (hepsi calisiyor mu?)
 [ ] Centikte takvim sekmesi var
 [ ] Ayarlar > Tema (Sistem / Koyu / Acik) ve Vurgu rengi calisiyor
 [ ] Tepsi simgesine cift tik (ya da dock sag tik > Ayarlar...) ayarlar penceresini aciyor
-[ ] NotchKurulum.exe kuruyor, Baslat menusunde gorunuyor,
+[ ] NotchWinKurulum.exe kuruyor, Baslat menusunde gorunuyor,
     "Uygulamalar" listesinden kaldirilabiliyor
 
 SORUN OLURSA
