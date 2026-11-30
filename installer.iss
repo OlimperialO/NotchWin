@@ -7,7 +7,7 @@
 [Setup]
 AppId={{7C3E5B1A-4D52-4C0A-9B1E-3F6A2D8E91C4}
 AppName={#AppName}
-AppVersion=1.1
+AppVersion=1.0
 AppPublisher={#AppName}
 DefaultDirName={autopf}\NotchWin
 DefaultGroupName={#AppName}
