@@ -1,4 +1,4 @@
-# Centik
+# NotchWin
 
 Windows 10/11 için macOS tarzı **çentik (notch)** ve **dock** uygulaması.
 
@@ -12,7 +12,7 @@ Windows 10/11 için macOS tarzı **çentik (notch)** ve **dock** uygulaması.
 - Tam ekranda otomatik gizlenme, çoklu ekran desteği, `Ctrl+Alt+N` kısayolu
 
 ## Kurulum
-**[⬇️ NotchKurulum.exe indir](https://github.com/OlimperialO/centik/releases/latest)** — indirip çalıştırın, kurulum sihirbazı gerisini halleder.
+**[⬇️ NotchKurulum.exe indir](https://github.com/OlimperialO/NotchWin/releases/latest)** — indirip çalıştırın, kurulum sihirbazı gerisini halleder.
 
 Kaynaktan çalıştırmak için (Python 3.10+):
 ```
