@@ -1,0 +1,73 @@
+CENTIK - Windows icin MacBook tarzi centik uygulamasi
+=====================================================
+
+KURULUM (Windows 10/11, Python 3.10 veya ustu gerekli)
+1) Bu klasorun icindekileri bir yere cikarin (zip'in icinde calistirmayin).
+2) Python yoksa https://www.python.org adresinden kurun.
+   Kurulumda "Add python.exe to PATH" kutusunu isaretleyin.
+3) build.bat dosyasina cift tiklayin. Birkac dakika surer.
+4) Klasorde iki dosya olusur:
+   - Notch.exe          : kurulum gerektirmez, cift tiklayinca calisir
+   - NotchKurulum.exe   : kurulum sihirbazi (baskasina da verilebilir)
+
+Hizli deneme (exe yapmadan): komut satirinda
+   pip install -r requirements.txt
+   pythonw notch.py
+
+Windows "Bilinmeyen yayinci" uyarisi gosterirse "Yine de calistir" deyin
+(uygulama imzali degil).
+
+DENENECEKLER (hepsi calisiyor mu?)
+[ ] Ekranin ust ortasinda kucuk siyah centik gorunuyor, saat yaziyor
+[ ] Fareyi uzerine getirince aciliyor, cekince kapaniyor
+[ ] Muzik/YouTube/Spotify calarken: centikte dalga animasyonu ve kayan sarki adi
+[ ] Acik halde: album kapagi, sarki adi, ilerleme cubugu (tiklayinca sariyor mu?)
+[ ] Onceki / oynat-duraklat / sonraki dugmeleri calisiyor
+[ ] Ses cubugu sesi degistiriyor, hoparlor simgesi sessize aliyor,
+    klavyedeki ses tuslariyla cubuk da kayiyor
+[ ] Pano: metin ve resim kopyalayin, listede gorunuyor mu; sag tik = sabitle
+[ ] Dosya rafi: bir dosyayi centige surukleyip birakin, sonra raftan
+    masaustune surukleyin
+[ ] Sayac: 5 dk secin, kapali centikte kalan sure gorunuyor mu;
+    bitince centik kendiliginden aciliyor ve ses cikiyor mu
+[ ] Kisayol: Ctrl+Alt+N centigi acip kapatiyor
+[ ] Tam ekran video/oyun acin: centik gizleniyor mu; fareyi ekranin
+    en ust ortasina goturunce gorunuyor mu
+[ ] Sistem tepsisi simgesine sag tik: Windows ile baslat, tam ekranda gizle,
+    kisayol, ekran secimi (2 monitor varsa), acilma hizi, cikis
+[ ] Dock: Windows gorev cubugu kayboldu, altta cam efektli dock var
+[ ] Dock simgelerinin uzerinde gezinince buyuyorlar ve adlari ustte cikiyor
+[ ] Dock'ta tiklama: kapali program aciliyor (simge zipliyor), acik olan one
+    geliyor, zaten ondeyse kuculuyor; orta tik = yeni pencere
+[ ] Dock sag tik: pencere listesi, "Dock'ta tut", kapat, "Centik ve Dock ayarlari"
+[ ] Ekrani kaplayan pencere acinca dock asagi saklaniyor, fareyi en alta
+    goturunce geri cikiyor
+[ ] Dosyayi Geri Donusum Kutusu simgesine birakinca cope gidiyor
+[ ] Sag alttaki kutu: ^ gercek gorev cubugunu (tepsi simgeleriyle) kisa sure
+    gosteriyor; Wi-Fi/ses simgesi hizli ayarlari, saat bildirim+takvimi aciyor
+[ ] Ikinci ekranda da dock ve saat var (ayarlardan "Dock tum ekranlarda")
+[ ] Ayarlar > Dock boyutu: Kucuk / Orta / Buyuk
+[ ] Dock'taki Baslat dugmesi cam Baslat panelini aciyor: arama, sabitlenenler,
+    son dosyalar, tum uygulamalar, guc menusu; Esc / disari tiklama kapatiyor
+    (Windows'un kendi menusu: Win tusu ya da Baslat dugmesine sag tik)
+[ ] Sag tik > "Dock'a uygulama ekle..." > "steam" yaz > tikla: Steam dock'a geliyor
+[ ] Ayarlardan "Dock" kapatilinca / uygulamadan cikinca gorev cubugu geri geliyor
+    (uygulama cokerse gorev cubugu gizli kalabilir: uygulamayi tekrar acip
+    kapatin ya da bilgisayari yeniden baslatin)
+[ ] Yeni bildirim gelince centik kisa sure genisleyip gosteriyor (ustune gelince
+    bekliyor, tiklayinca bildirim merkezi aciliyor)
+[ ] Ses tuslariyla sesi degistirince centikte ses cubugu cikiyor; kulaklik
+    takinca "Ses cikisi: ..." yaziyor
+[ ] Dock'ta okunmamis bildirimi olan uygulamada kirmizi sayi rozeti var
+[ ] Dock simgesini surukleyip yerini degistirebiliyor; yukari cekip birakinca
+    dock'tan kaldiriliyor
+[ ] Acik programin simgesinde durunca pencerelerinin canli onizlemesi cikiyor
+[ ] Bir klasoru dock'a birakinca sabitleniyor; tiklayinca icindekiler aciliyor
+[ ] Centikte takvim sekmesi var
+[ ] Ayarlar > Tema (Sistem / Koyu / Acik) ve Vurgu rengi calisiyor
+[ ] Tepsi simgesine cift tik (ya da dock sag tik > Ayarlar...) ayarlar penceresini aciyor
+[ ] NotchKurulum.exe kuruyor, Baslat menusunde gorunuyor,
+    "Uygulamalar" listesinden kaldirilabiliyor
+
+SORUN OLURSA
+Calismayan sey ve (varsa) hata mesaji ya da ekran goruntusu gonderin.
