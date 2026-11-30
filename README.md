@@ -14,8 +14,6 @@ Windows 10/11 için macOS tarzı **çentik (notch)** ve **dock** uygulaması.
 ## Kurulum
 **[⬇️ NotchKurulum.exe indir](https://github.com/OlimperialO/centik/releases/latest)** — indirip çalıştırın, kurulum sihirbazı gerisini halleder.
 
-Demo videosu da aynı sayfada (`Centik-demo.mp4`).
-
 Kaynaktan çalıştırmak için (Python 3.10+):
 ```
 pip install -r requirements.txt
@@ -23,3 +21,6 @@ pythonw notch.py
 ```
 
 Exe oluşturmak için `build.bat` dosyasını çalıştırın; `Notch.exe` ve `NotchKurulum.exe` oluşur.
+
+## Lisans
+Bu proje [GNU GPL v3.0](LICENSE) lisansı ile dağıtılmaktadır.
